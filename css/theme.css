@@ -659,13 +659,20 @@
   box-shadow: var(--ombre-4);
 }
 
-/* Le badge prolonge la phrase qu'il jouxte — « une maîtrise en
-   intelligence d'affaires de HEC Montréal ». Il l'atteste plutôt qu'il
-   ne l'orne, d'où le lien vers Credly : l'image ne prouve rien par
-   elle-même, l'émetteur seul fait foi. Rien n'est chargé depuis Credly,
-   le badge est servi d'ici. */
+/* Les titres prolongent la phrase qu'ils jouxtent — « une maîtrise en
+   intelligence d'affaires de HEC Montréal ». Ils l'attestent plutôt
+   qu'ils ne l'ornent, d'où les liens vers l'émetteur : une image ne
+   prouve rien par elle-même, seul celui qui a délivré le titre fait
+   foi. Rien n'est chargé depuis Credly ni depuis l'Ordre, les deux
+   visuels sont servis d'ici. */
 .certification-titre {
   margin: var(--e-5) 0 var(--e-3);
+}
+
+.certifications {
+  display: flex;
+  flex-direction: column;
+  gap: var(--e-3);
 }
 
 .certification {
@@ -686,12 +693,14 @@
   box-shadow: var(--ombre-2);
 }
 
-/* Le badge est carré et ne doit jamais se laisser comprimer par le
-   texte qui l'accompagne. */
+/* Les deux visuels partagent une colonne de largeur fixe : le badge est
+   carré, le logo de l'Ordre est deux fois plus large que haut. Contraints
+   en largeur et libres en hauteur, chacun garde ses proportions et les
+   deux lignes de texte restent alignées. */
 .certification-badge {
-  flex: 0 0 auto;
+  flex: 0 0 72px;
   width: 72px;
-  height: 72px;
+  height: auto;
 }
 
 .certification-corps {
